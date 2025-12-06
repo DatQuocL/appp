@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "444291246834",
+    "firebase_url": "https://graduation-project-5459f-default-rtdb.firebaseio.com",
+    "project_id": "graduation-project-5459f",
+    "storage_bucket": "graduation-project-5459f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:444291246834:android:ccfbdcbf7b8e57e6107e6b",
+        "android_client_info": {
+          "package_name": "com.example.car_dashboard_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAW5VKrzLCFGyWr7pKr7Hi-YQQqEGkLms"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:444291246834:android:5a260807e066be8d107e6b",
+        "android_client_info": {
+          "package_name": "com.example.graduationproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAW5VKrzLCFGyWr7pKr7Hi-YQQqEGkLms"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:444291246834:android:fad294e3a96e0ca5107e6b",
+        "android_client_info": {
+          "package_name": "com.example.sdgp_95"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAW5VKrzLCFGyWr7pKr7Hi-YQQqEGkLms"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
